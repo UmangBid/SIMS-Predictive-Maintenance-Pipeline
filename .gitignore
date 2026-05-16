@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+.env/
+env/
+.claude/
+
+# Raw datasets (large, downloaded automatically by training scripts)
+data/raw/
+data/raw_ims/
+
+# IMS processed data (generated, large)
+data/processed_ims/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+pyrightconfig.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kaggle credentials
+kaggle.json
+
+# Cache
+.pytest_cache/
+
+# Temp / generated files
+*.tmp
+*.log

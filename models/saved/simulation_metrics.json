@@ -1,0 +1,39 @@
+{
+  "n_simulations": 50,
+  "n_machines": 50,
+  "n_periods": 100,
+  "policies": {
+    "reactive": {
+      "avg_total_cost": 7577600.0,
+      "avg_downtime_hours": 757.76,
+      "availability_pct": 99.36853333333333,
+      "avg_failures": 47.36,
+      "preventive_actions": 0.0
+    },
+    "scheduled": {
+      "avg_total_cost": 2149600.0,
+      "avg_downtime_hours": 784.96,
+      "availability_pct": 99.34586666666668,
+      "avg_failures": 11.56,
+      "preventive_actions": 150.0
+    },
+    "optimized": {
+      "avg_total_cost": 166360.0,
+      "avg_downtime_hours": 205.04,
+      "availability_pct": 99.82913333333332,
+      "avg_failures": 0.42,
+      "preventive_actions": 49.58
+    },
+    "noisy_predictor": {
+      "avg_total_cost": 270520.0,
+      "avg_downtime_hours": 389.04,
+      "availability_pct": 99.6758,
+      "avg_failures": 0.5,
+      "preventive_actions": 95.26
+    }
+  },
+  "cost_reduction_pct": 97.8,
+  "downtime_reduction_pct": 72.9,
+  "failure_reduction_pct": 99.1,
+  "availability_gain_pp": 0.5
+}

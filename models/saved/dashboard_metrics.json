@@ -1,0 +1,148 @@
+{
+  "autoencoder": {
+    "input_dim": 16,
+    "hidden_dim": 128,
+    "latent_dim": 64,
+    "num_layers": 2,
+    "seq_len": 30,
+    "epochs": 100,
+    "train_loss_final": 0.000731455873118647,
+    "val_loss_best": 9.63157497385163e-05,
+    "anomaly_threshold": 0.0002731878898339346,
+    "anomaly_threshold_sigma": 3.0,
+    "test_anomaly_rate": 0.1635181317638124,
+    "test_mean_score": 0.00018859124975278974,
+    "test_max_score": 0.019260292872786522,
+    "training_samples": 94199,
+    "total_train_samples": 138803
+  },
+  "predictor": {
+    "input_dim": 16,
+    "hidden_dim": 256,
+    "num_layers": 3,
+    "epochs": 38,
+    "f1": 0.8701164676396874,
+    "precision": 0.8438661710037175,
+    "recall": 0.8980523432744979,
+    "auc": 0.9893404738774934,
+    "optimal_threshold": 0.482666015625,
+    "training_samples": 138803,
+    "pos_rate": 0.15812338888645172
+  },
+  "xgboost": {
+    "rmse": 17.532813126615263,
+    "mae": 12.15008544921875,
+    "r2": 0.8193270564079285,
+    "within_10_pct": 57.31248189979728,
+    "within_20_pct": 79.50850192379298,
+    "n_features": 269,
+    "n_estimators": 1000,
+    "max_depth": 8,
+    "learning_rate": 0.03,
+    "training_samples": 111227,
+    "feature_importance_top15": [
+      {
+        "feature": "sensor_11_roll20_max",
+        "importance": 0.24636049568653107
+      },
+      {
+        "feature": "sensor_13_roll10_max",
+        "importance": 0.07637760043144226
+      },
+      {
+        "feature": "sensor_13_roll5_max",
+        "importance": 0.036989662796258926
+      },
+      {
+        "feature": "sensor_4_roll20_max",
+        "importance": 0.03664669021964073
+      },
+      {
+        "feature": "sensor_9_roll5_mean",
+        "importance": 0.03218240663409233
+      },
+      {
+        "feature": "sensor_9_div_sensor_7",
+        "importance": 0.02733158878982067
+      },
+      {
+        "feature": "sensor_9_div_sensor_12",
+        "importance": 0.02581964060664177
+      },
+      {
+        "feature": "sensor_13_roll20_max",
+        "importance": 0.024966254830360413
+      },
+      {
+        "feature": "sensor_21_roll10_mean",
+        "importance": 0.019646691158413887
+      },
+      {
+        "feature": "sensor_11_roll10_max",
+        "importance": 0.018599480390548706
+      },
+      {
+        "feature": "sensor_15_roll20_max",
+        "importance": 0.016934648156166077
+      },
+      {
+        "feature": "sensor_14_roll20_max",
+        "importance": 0.01368278730660677
+      },
+      {
+        "feature": "sensor_9_roll20_max",
+        "importance": 0.013002770952880383
+      },
+      {
+        "feature": "sensor_9_roll10_mean",
+        "importance": 0.012507348321378231
+      },
+      {
+        "feature": "sensor_8_roll20_max",
+        "importance": 0.009901775978505611
+      }
+    ]
+  },
+  "survival": {
+    "concordance_index": 0.8362489746967589,
+    "rmse_failures": 377.939872906022,
+    "n_events": 107,
+    "n_censored": 24064,
+    "n_covariates": 14,
+    "aic": 5093.071253785531,
+    "log_likelihood": -2530.5356268927653
+  },
+  "simulation": {
+    "n_simulations": 50,
+    "n_machines": 50,
+    "n_periods": 100,
+    "policies": {
+      "reactive": {
+        "avg_total_cost": 7446400.0,
+        "avg_downtime_hours": 744.64,
+        "availability_pct": 99.37946666666667,
+        "avg_failures": 46.54,
+        "preventive_actions": 0.0
+      },
+      "scheduled": {
+        "avg_total_cost": 2008800.0,
+        "avg_downtime_hours": 770.88,
+        "availability_pct": 99.35759999999999,
+        "avg_failures": 10.68,
+        "preventive_actions": 150.0
+      },
+      "optimized": {
+        "avg_total_cost": 181464.0,
+        "avg_downtime_hours": 204.68,
+        "availability_pct": 99.82943333333334,
+        "avg_failures": 0.39,
+        "preventive_actions": 49.61
+      }
+    },
+    "cost_reduction_pct": 97.6,
+    "downtime_reduction_pct": 72.5,
+    "failure_reduction_pct": 99.2,
+    "availability_gain_pp": 0.4
+  },
+  "timestamp": "2026-04-24T15:34:31.867594"
+}
